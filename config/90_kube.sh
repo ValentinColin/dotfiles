@@ -13,5 +13,5 @@ alias kl="kubectl logs"
 
 source <(kubectl completion zsh)
 
-# /!\ Must be call AFTER setting aliases
-compdef k=kubectl
+# Must be call AFTER setting aliases
+compdef _kubectl k

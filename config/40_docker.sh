@@ -28,7 +28,7 @@
 alias d=docker
 alias dc="docker compose"
 alias dcu="docker compose up -d"
-alias dcd="docker compose down"
+alias dcd="docker compose down --volumes"
 alias swarm="docker swarm"
 alias di="docker inspect"
 alias dim="docker images"
