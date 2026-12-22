@@ -38,10 +38,11 @@ bindkey '^R'      history-incremental-pattern-search-backward
 ### Completion ###
 ##################
 fpath+=~/.zfunc
+fpath+=~/.zsh/completions
 autoload -Uz compinit
 compinit
 zmodload -i zsh/complist
-# setopt completealiases          # complete alisases # NOTE: DISABLED IN ORDER TO WORK WITH KUBECTL, wtf?
+#setopt completealiases          # complete alisases # NOTE: DISABLE IN ORDER TO WORK WITH KUBECTL
 setopt hash_list_all            # hash everything before completion
 setopt always_to_end            # when completing from the middle of a word, move the cursor to the end of the word
 setopt auto_param_slash         # when completing a directory, a slash is added
@@ -141,7 +142,7 @@ source "${0:a:h}"/antigen/antigen.zsh
 # Bundle
 #antigen bundle zsh-users/zsh-completions        # remove good completions, so no
 #antigen bundle zsh-users/zsh-autosuggestions    # not smart
-
+antigen bundle atuinsh/atuin@main                # smart history
 antigen bundle zsh-users/zsh-syntax-highlighting
 
 antigen apply
