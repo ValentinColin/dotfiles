@@ -18,16 +18,13 @@
       "alignment": "left",
       "segments": [
         {
-          "properties": {
-            "cache_duration": "none"
-          },
           "template": "{{.Icon}} ",
           "foreground": "p:os",
           "type": "os",
           "style": "plain"
         },
         {
-          "properties": {
+          "options": {
             "cache_duration": "none"
           },
           "template": "{{ if .Error }}({{ .Error }}){{ else }}(\ue235 {{ .Full }}){{ end }} ",
@@ -36,7 +33,7 @@
           "style": "plain"
         },
         {
-          "properties": {
+          "options": {
             "cache_duration": "none"
           },
           "template": "{{ if .SSHSession }}\ueba9 {{ end }}{{ .UserName }}@{{ .HostName }} ",
@@ -55,8 +52,7 @@
           "template": "☸ {{.Context}}{{if .Namespace}}({{.Namespace}}){{end}} "
         },
         {
-          "properties": {
-            "cache_duration": "none",
+          "options": {
             "home_icon": "~",
             "style": "agnoster_full"
           },
@@ -66,7 +62,7 @@
           "style": "plain"
         },
         {
-          "properties": {
+          "options": {
             "cache_duration": "none"
           },
           "template": "\uf105",
@@ -81,9 +77,8 @@
       "alignment": "right",
       "segments": [
         {
-          "properties": {
+          "options": {
             "branch_icon": "\ue725 ",
-            "cache_duration": "none",
             "no_commits_icon": "\uf0c3 "
           },
           "foreground": "p:red",
